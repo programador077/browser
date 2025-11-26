@@ -1,0 +1,8 @@
+PyQt5
+PyQtWebEngine
+transformers
+torch
+beautifulsoup4
+requests
+selenium
+playwright
